@@ -1,0 +1,42 @@
+Create Kingdoms: Alaska v3.0.0 — Industrial Modernization
+Minecraft Java Edition 1.21.1 | NeoForge 21.1.265 | 64-bit Java 21
+Allocate 8 GB to Minecraft; 16 GB total system RAM recommended. On a computer with 32 GB RAM, 12 GB may help if necessary. Shaders start disabled.
+Use only the exact v3.0.0 pack. The full local archive has 161 JARs. Obtain third-party files from authorized sources; the complete bundled ZIP is not approved for public redistribution yet.
+
+ENGINEERING ACADEMY
+94 quests, 11 chapters, 33 diagrams, 17 tutorial rewards. Lessons are individual; technology research is shared across the entire server. Existing Create and AE2 technology remains available. Open the quest book for step-by-step lessons. Type /research to view the next stage and contribution counters. In Survival, /researchsubmit removes needed matching items directly from your inventory, up to the outstanding requirement for each material. It is not a preview. Store anything you do not want to donate elsewhere first. Partial contributions count globally; when all requirements are met the next stage unlocks and recipes synchronize. You do not need to join a single FTB party. Do not use commands to grant stages manually. New Mekanism ores generate in new terrain only; lead generation uses existing TFMG lead instead.
+
+Industrial Modernization
+  64 x Precision Mechanism
+  64 x Sturdy Sheet
+  64 x Brass Casing
+  128 x Steel Ingot
+  16 x Overcharged Diamond
+  32 x Logic Processor
+  32 x Calculation Processor
+  32 x Engineering Processor
+
+Nuclear Modernization
+  16 x Reactor Rod
+  32 x Reactor Casing
+  8 x Netherite Magnet
+  16 x Overcharged Diamond
+  64 x Engineering Processor
+  64 x Advanced Control Circuit
+  32 x Steel Casing
+
+Advanced Automation
+  16 x Singularity
+  16 x Quantum Processor
+  64 x Engineering Processor
+  64 x Elite Control Circuit
+  64 x Reinforced Alloy
+
+Quantum Engineering
+  64 x Quantum Processor
+  64 x Singularity
+  8 x Quantum Computer Accelerator
+  4 x Matrix Speed Core
+  64 x Ultimate Control Circuit
+  32 x Polonium Pellet
+  32 x Plutonium Pellet

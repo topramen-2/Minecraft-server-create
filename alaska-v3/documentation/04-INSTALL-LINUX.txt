@@ -1,0 +1,20 @@
+Create Kingdoms: Alaska v3.0.0 — Industrial Modernization
+Minecraft Java Edition 1.21.1 | NeoForge 21.1.265 | 64-bit Java 21
+Allocate 8 GB to Minecraft; 16 GB total system RAM recommended. On a computer with 32 GB RAM, 12 GB may help if necessary. Shaders start disabled.
+Use only the exact v3.0.0 pack. The full local archive has 161 JARs. Obtain third-party files from authorized sources; the complete bundled ZIP is not approved for public redistribution yet.
+
+LINUX
+
+1. Install Minecraft Launcher from https://www.minecraft.net/download and sign in to your Java Edition account.
+2. Run vanilla Minecraft 1.21.1 once, then quit the game and launcher.
+3. Install 64-bit Java 21 from https://adoptium.net/temurin/releases/?version=21 if needed.
+4. Obtain the NeoForge 21.1.265 installer from https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.265/neoforge-21.1.265-installer.jar (also included in the local full pack).
+5. Extract the authorized complete pack into a new empty game folder. Do not mix it with old mods. If using a manifest-based distribution, obtain every listed exact file before continuing.
+6. Example game folder: ~/Games/Alaska-v3.0.0. Use your file manager to extract the ZIP into that folder. Open a terminal in the installer folder and run: java -jar neoforge-21.1.265-installer.jar Choose Install client and retain the launcher directory. On Arch, Java 21 is available via sudo pacman -S jre21-openjdk; on other distributions use their supported Java 21 package or Temurin. Check java -version. If another Java is default, use the Java 21 executable directly.
+
+7. In Minecraft Launcher, open Installations, select New installation, name it Alaska v3.0.0, select the NeoForge 21.1.265 version (often shown as neoforge-21.1.265), and browse to the extracted game folder. The folder must directly contain mods, config and resourcepacks.
+8. Open More Options. In JVM Arguments replace the existing -Xmx value with -Xmx8G; keep the other arguments and do not add a second -Xmx setting. Save and launch.
+9. From the main menu, open Options > Resource Packs and ensure Alaska-Academy-Diagrams is enabled. Keep shaders off initially.
+10. Open Multiplayer > Add Server. Enter the address supplied privately by the server administrator. Save and join.
+11. Open the quest book from the inventory quest icon or the configured FTB Quests key (check Options > Controls). Type /research in chat to see shared goals.
+Troubleshooting: If NeoForge is missing, rerun its installer with Install client selected. If the server rejects your mods, check the game directory and exact mod versions; do not add old JARs. If the game runs out of memory, close other apps, reduce render distance and consider 12 GB only if sufficient system memory is available. Send latest.log to the administrator privately, after checking for personal information.

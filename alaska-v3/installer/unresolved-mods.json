@@ -1,0 +1,388 @@
+[
+  {
+    "filename": "ExtendedAE-1.21-2.2.43-neoforge.jar",
+    "size": 5913764,
+    "sha256": "d723ad922d51868eaa393aa6c5439ce21ead37562dc48f29a08ef5828e841838",
+    "license": "LGPL-3.0",
+    "mods": [
+      {
+        "id": "extendedae",
+        "name": "ExtendedAE",
+        "version": "1.21-2.2.43-neoforge",
+        "url": "https://github.com/GlodBlock/ExtendedAE"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": [],
+    "sha1": "fa23f057d44cd66c49271f7f0e503e5c9dd5bf14",
+    "sha512": "78b0fdbb93a194df6e5b600d226640ff7af94dd417e3be08c4014c4cdd8d3afd70df33e3b6b671ce5fb855def8f2e0d9550582c8eee7a29790aa198128bfe62b"
+  },
+  {
+    "filename": "StorageDrawers-neoforge-1.21.1-13.11.4.jar",
+    "size": 1131419,
+    "sha256": "8bdbc98f32f4166061439e8dda346345012788ddebaeb743a3b585d8a0a0fbbc",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "storagedrawers",
+        "name": "Storage Drawers",
+        "version": "13.11.4",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/jaquadro/StorageDrawers/issues",
+    "license_files": [
+      "LICENSE"
+    ],
+    "sha1": "5347db4d1150b132841bd124d1608f812bf8076f",
+    "sha512": "cb237aab04bc667ca7dc56efa1cb638b3f42af2f24524c45cc9999226180b112a0c97c61d13c105d47dbecbee5cbfbba29a2e3b2e284103656a08533c5525e48"
+  },
+  {
+    "filename": "ae2jeiintegration-1.2.1.jar",
+    "size": 91710,
+    "sha256": "2989c5d762d3f14a58b4db6519daaff81e719dff3445a2b39328948ac23e548b",
+    "license": "LGPL-3.0",
+    "mods": [
+      {
+        "id": "ae2jeiintegration",
+        "name": "AE2 JEI Integration",
+        "version": "1.2.1",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": [],
+    "sha1": "e99898b3e9c32bf6ac757e7ad50247746622cdfc",
+    "sha512": "5aa19cdf7c97c2d2a24d74f8b84379222aa34b5ce86b86c7fb799526e8f268dfa080a4f587c9c96704b40430c7c728aa1b5391ae67346d702e2fe31e691b8c48"
+  },
+  {
+    "filename": "aero_no_horizon-1.0.4.jar",
+    "size": 438329,
+    "sha256": "8e92cb3c84186134b5579369360dbf010abda8fedf82a9410c5e237c612760cc",
+    "license": "None",
+    "mods": [
+      {
+        "id": "aero_no_horizon",
+        "name": "Aeronautics No Horizon",
+        "version": "1.0.4",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": [],
+    "sha1": "b68f9cee25f6bdce90a7dacd2a924b47dbf48705",
+    "sha512": "fa14cabc3bd3aad0996d4e9fa4fd7fed357afd453b091238476f9cefcbdb620c603d43c087ea11ecb711bd5592f40ff087cdb56d27576c134ef7ef4f93ff02f2"
+  },
+  {
+    "filename": "alexsdelight-1.6.jar",
+    "size": 89430,
+    "sha256": "c2aba998af8e9bf910cb0bc3e43b46e9d8fbdbe77ef731491cee2c23483052db",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "alexsdelight",
+        "name": "Alexs Delight",
+        "version": "1.6",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": [],
+    "sha1": "19e8d1e255c431b706e79412be92d8448c668f4c",
+    "sha512": "b0998752d5a17aaf56cbf60028f0328a0823452159e0418de34ecf5bb701e638db4eb698cf55969249c3096f78ff4c06c58e031113c96331360f074a398c92ab"
+  },
+  {
+    "filename": "blockui-1.0.209-1.21.1.jar",
+    "size": 468001,
+    "sha256": "eec023231b21a606306cac6c588b5b07f51741f5e5bc831dba709d52332b82ab",
+    "license": "GPL3",
+    "mods": [
+      {
+        "id": "blockui",
+        "name": "UI Library Mod",
+        "version": "1.0.209-1.21.1",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/ldtteam/BlockUI/issues/new/choose",
+    "license_files": [],
+    "sha1": "01cba16a7d71521b81d791a07740464e6d70d0a6",
+    "sha512": "4b1795245d3864d66f01145fdf8cd06a9c6893486dafdabf5f3e8090dc1f499d7011163f062dbb733a1a0826340699b656f7e0342ceb523a3780cfa627881ae2"
+  },
+  {
+    "filename": "domum-ornamentum-1.0.231-main.jar",
+    "size": 1143596,
+    "sha256": "04c0c902bdbcbd48e38bee5a323907ae0b7b7db4ff4a3e4da7c45334b65610a1",
+    "license": "GPL3",
+    "mods": [
+      {
+        "id": "domum_ornamentum",
+        "name": "Domum Ornamentum",
+        "version": "${file.jarVersion}",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/ldtteam/Domum-Ornamentum/issues/new/choose",
+    "license_files": [],
+    "sha1": "a8ec9660788133676fd440ce6998d813184cd486",
+    "sha512": "483061574a8452ce6b5b25779431540fc4e444123a987633546b290e9beb03ce094d0bdb80f28fb1dbc2317fd91d1dfbde1c4c0619dbf124768744cb8bc6ea35"
+  },
+  {
+    "filename": "framework-neoforge-1.21.1-0.13.19-signed.jar",
+    "size": 462399,
+    "sha256": "5ff7eafbb6c33702de71529c06003929199cdda7cefe9371e42ed90d62adcc95",
+    "license": "LGPLv2.1",
+    "mods": [
+      {
+        "id": "framework",
+        "name": "Framework",
+        "version": "0.13.19",
+        "url": "https://mrcrayfish.com/mods?id=framework"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": [
+      "LICENSE_framework"
+    ],
+    "sha1": "8bd94e148a9d9f01873dbba6ad12def9e6a797e6",
+    "sha512": "bca233ff2c364cb653e74e4cc08ed40aad3e337e47e77d90795bc3c24f8f352eced107a879d115f84a526b13e624ba56b7cc2bfaeac735a207f064ecaf1ee435"
+  },
+  {
+    "filename": "ftb-library-neoforge-2101.1.40.jar",
+    "size": 1643436,
+    "sha256": "d97d8ae91b5049406f1bac5634ecbceafe7ff0f00e850047792deef4aec05d50",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "ftblibrary",
+        "name": "FTB Library",
+        "version": "2101.1.40",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://go.ftb.team/support-mod-issues",
+    "license_files": [],
+    "sha1": "e5f24391a447754dbc6d37d866981f47d67bb664",
+    "sha512": "e8c6b9670b8fbf20b3e7fde910ed7b3b5a6827180a3373bab3041e6f764a32e8048cbfaed66bc3bea8ace0ba8fd6bf60289ec00e68054c6505ab80a0b11168a1"
+  },
+  {
+    "filename": "ftb-quests-neoforge-2101.1.39.jar",
+    "size": 1670999,
+    "sha256": "40f9bea7bb96e8129303b0dc1b9e47b38234f52018ff332f967be03df07a466e",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "ftbquests",
+        "name": "FTB Quests",
+        "version": "2101.1.39",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/FTBTeam/FTB-Mods-Issues/issues",
+    "license_files": [],
+    "sha1": "d5a0de6ad0517fd843ea830b49b06287c0686906",
+    "sha512": "7fcb961c60fef951b4c3cbfd33c86fbffb22359a73794e78379398fd2254361dd318984b6311ad67919f4d6a0d049bf8782064c7a939f19fba813dd41d2a4c99"
+  },
+  {
+    "filename": "ftb-teams-neoforge-2101.1.12.jar",
+    "size": 308430,
+    "sha256": "b3f33436070b7ae4a706280561f1d2f1d1eb1a089cb13ec9851e99646165aed2",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "ftbteams",
+        "name": "FTB Teams",
+        "version": "2101.1.12",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://go.ftb.team/support-mod-issues",
+    "license_files": [],
+    "sha1": "9c831fbbbccf2178827c3ccf278b2f2a0ce57306",
+    "sha512": "c2c8853615c1ec97e0ace07c320db8f0ad4a18c59746e1d30c86f7af0e6ad36d9bbfe0ca6a365aa63d29244e1690323296fb29d99a38bab97e2c19181a57e376"
+  },
+  {
+    "filename": "ftb-xmod-compat-neoforge-21.1.14.jar",
+    "size": 149952,
+    "sha256": "143c79710af4e17dbff7bb933f2e17c667091353e188e5d53fdaab4220a5ff64",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "ftbxmodcompat",
+        "name": "FTB XMod Compat",
+        "version": "21.1.14",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": [],
+    "sha1": "8dc3db7b8aa93eabac54237c5d53bfea15f92ba5",
+    "sha512": "bdd3c37a4748ae4c27153af584e69edcb4df52d40c2fbdead35dc1b8a9697f612945c37e147ba71a7edc9dd1d0a161cee1bb2b791e6c7cd1e83d8f8cf2eb678a"
+  },
+  {
+    "filename": "let_it_walk-0.1.4.jar",
+    "size": 725535,
+    "sha256": "23e68743799d7239c90773450ff0fb00f16e6d483c446f71b1e716ef36ee5b2e",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "let_it_walk",
+        "name": "Let it Walk!",
+        "version": "0.1.4",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": [],
+    "sha1": "5362bcc88335f69cb66fb121ab152834f2f4fbfe",
+    "sha512": "556c999634dfc73e61ee71bdc4837ef78a9b392ae6a6c0f5ec171441e5cc1fefa0560e5af002453c2aca4fb69bfee2e32116a4f4e0768f665a698eee1936a536"
+  },
+  {
+    "filename": "minecolonies-1.1.1403-1.21.1.jar",
+    "size": 78325447,
+    "sha256": "c8d4373ffc8a76638c8edf2bb6716f9209599032209c48d0d559b787f69a0561",
+    "license": "GPL3",
+    "mods": [
+      {
+        "id": "minecolonies",
+        "name": "MineColonies",
+        "version": "1.1.1403-1.21.1",
+        "url": "https://minecolonies.com"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/ldtteam/minecolonies/issues/new/choose",
+    "license_files": [
+      "assets/minecolonies/LICENSE"
+    ],
+    "sha1": "3be2b5521f45271c77671673e834c57c2296d3e4",
+    "sha512": "9f19bbb911e9aeabbcbfaefc0947a0b0e492bfa006a0808726e80e87180c5da69d8e70ef40cb3d41394566ddf5bd359cf4962439e4ee00e3c7aaabe82b3e8f1f"
+  },
+  {
+    "filename": "multipiston-1.2.58-1.21.1.jar",
+    "size": 34139,
+    "sha256": "7ca26db4648589b7f76694c249d5096c0c0afb7615fe6adf9f638c6c825c15e7",
+    "license": "GPL3",
+    "mods": [
+      {
+        "id": "multipiston",
+        "name": "Multi-Piston",
+        "version": "1.2.58-1.21.1",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/ldtteam/Piston-Unlimited/issues/new/choose",
+    "license_files": [],
+    "sha1": "2b63be739da24247328e4052ec91c928230d0390",
+    "sha512": "60007e72516857228c45cbfee14ec18c9c4e89b626ecdd659fff3a146d5dc527d52563645e3348b79820f7eeb0b6d3aeab4394e7b6d6a065666ed04333c05a48"
+  },
+  {
+    "filename": "refurbished_furniture-neoforge-1.21.1-1.0.22-signed.jar",
+    "size": 7133477,
+    "sha256": "953a7840261eb79959769a97caa60cba2ee141700a4cbe208825268327136bdf",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "refurbished_furniture",
+        "name": "MrCrayfish's Furniture Mod: Refurbished",
+        "version": "1.0.22",
+        "url": "https://mrcrayfish.com/mods/furniture_refurbished"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": [
+      "LICENSE_refurbished_furniture"
+    ],
+    "sha1": "6c209e6b755ff26218efd55aedf2dea49183d29b",
+    "sha512": "fde4f40a3a6439c43df1f522a92a1bd16e4a175966d17efe9dea425d42f7906e7ed7771fd84182b1fd7f3bb86ecd6b969fdca3c4aca4719597e4832e75ae2511"
+  },
+  {
+    "filename": "sophisticatedbackpacks-1.21.1-3.26.18.2235.jar",
+    "size": 1258042,
+    "sha256": "5ab9275e2bb250a8c69610d55d7a56082da42c51e887ccaadf9b913276a32a84",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "sophisticatedbackpacks",
+        "name": "Sophisticated Backpacks",
+        "version": "3.26.18",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/P3pp3rF1y/SophisticatedBackpacks/issues",
+    "license_files": [],
+    "sha1": "5acbe7c23a88337376587aa8bd9109bd49c326b2",
+    "sha512": "7f245e52aee58f401db7a3cd19119344b904d2cc791864322a9eb8a6c3c8d5f5d79d21d23f09eeeac71b814be01775c75f43ef944d0272638d8d57bb4955626e"
+  },
+  {
+    "filename": "sophisticatedcore-1.21.1-1.5.21.2439.jar",
+    "size": 1825693,
+    "sha256": "6bf1e502d6e8928fbf5beda4b0a2e1d6e4edf5265cf45a966494395ee577c7ab",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "sophisticatedcore",
+        "name": "Sophisticated Core",
+        "version": "1.5.21",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-core"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/P3pp3rF1y/SophisticatedCore/issues",
+    "license_files": [],
+    "sha1": "e3755e15ab7a1603bc13ed3e077c77bf9c48011c",
+    "sha512": "0a6cb041708f68855b2ee771c3dd2cea41d593a838823b65006c63d61d3e526692d23d7dfd8b759d736c53c7452687cb1047e86499ca6870ebfc3ad6371e3bc9"
+  },
+  {
+    "filename": "stagelock-neoforge-1.21.1-0.1.2.jar",
+    "size": 315728,
+    "sha256": "8419ed9580cb0c624be346bbe5b3970bb9fa75bdfc28ecde26feacfec22dae3a",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "stagelock",
+        "name": "StageLock",
+        "version": "0.1.2",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": [],
+    "sha1": "6ec248916073d0caa3adb09987403879e3df917c",
+    "sha512": "51387e607d4548a6aea87691f8edd854b441175a23265a7bc25dbd9258267744e344da0b59ae0fe47e603d039da17abf7c5b8bf7a924a8c07fa4caa59f6ec8f9"
+  },
+  {
+    "filename": "structurize-1.0.832-1.21.1.jar",
+    "size": 1063849,
+    "sha256": "b6ede7635c63a80bd3d034c1ad3e74c648b8478f341f883d7d29c3dcf90b79ce",
+    "license": "GPL 3.0",
+    "mods": [
+      {
+        "id": "structurize",
+        "name": "Structurize",
+        "version": "1.0.832-1.21.1",
+        "url": "https://minecolonies.com/"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/ldtteam/structurize/issues/new/choose",
+    "license_files": [],
+    "sha1": "be15d6924bcca76bf5ac107e2ce5ac4d948d82e2",
+    "sha512": "0d535f32033d4e2369e35c061cfc4efa994836d5bacd2d503765b79857728ef69297a6997c30e44ecfd74c058b8e7e4624c85dfbc1993013e8c20110afaf7945"
+  },
+  {
+    "filename": "tfmg-1.21.1-1.2.3a-community.jar",
+    "size": 5052013,
+    "sha256": "1c62d14061c8252797543b8f7a1ca4deda87ae41f3bbade599ed161dfd2de48a",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "tfmg",
+        "name": "Create: The Factory Must Grow",
+        "version": "1.2.3a-community",
+        "url": "https://github.com/Metallurgists-of-Create/Create-TFMG-CE"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/Metallurgists-of-Create/Create-TFMG-CE/issues/",
+    "license_files": [],
+    "sha1": "7c334742d3db9463b52d16f61ea42471a069902b",
+    "sha512": "ae91ae0ada26197bc40543bf3cbfe0922355f4d44291ebb36c48641b36d81dc3f32c28532edb5b9755739fadcc5978d5186a158d0d7ed77b47eac086280c2e0b"
+  }
+]

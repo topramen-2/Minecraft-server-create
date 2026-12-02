@@ -1,0 +1,2648 @@
+[
+  {
+    "filename": "AdChimneys-1.21.1-11.1.14.0-NeoForge-build.1236.jar",
+    "size": 355284,
+    "sha256": "f0696e673c3629956c5b2e8a773d0f4eb9bbce0e1718b4f233d750ac3a1ca1af",
+    "license": "All rights reserved",
+    "mods": [
+      {
+        "id": "adchimneys",
+        "name": "Advanced Chimneys",
+        "version": "11.1.14.0",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/advanced-chimneys"
+      }
+    ],
+    "issueTrackerURL": "https://www.curseforge.com/minecraft/mc-mods/advanced-chimneys/issues",
+    "license_files": []
+  },
+  {
+    "filename": "AdvancedAE-1.6.12-1.21.1.jar",
+    "size": 4791255,
+    "sha256": "a01d9718667ac13899013e91c5b0b7708b9b9db1da9b8e380772dde54bbe8f41",
+    "license": "LGPL-3.0",
+    "mods": [
+      {
+        "id": "advanced_ae",
+        "name": "Advanced AE",
+        "version": "1.6.12-1.21.1",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/pedroksl/AdvancedAE/issues",
+    "license_files": []
+  },
+  {
+    "filename": "AmbientSounds_NEOFORGE_v6.3.11_mc1.21.1.jar",
+    "size": 84815086,
+    "sha256": "72f57a9ba621f18994a17c5882f2d7fa34d27fa3614c1073d49bd3deda61b8d8",
+    "license": "LGPL-3.0-only",
+    "mods": [
+      {
+        "id": "ambientsounds",
+        "name": "AmbientSounds",
+        "version": "6.3.11",
+        "url": "https://modrinth.com/mod/ambientsounds"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/CreativeMD/AmbientSounds/issues",
+    "license_files": []
+  },
+  {
+    "filename": "BetterFoliageRenewed-NeoForge-1.21-6.0.jar",
+    "size": 388038,
+    "sha256": "f653c453d12e9b6b4db0a2abbac1fd1de25753950167b9bbf5b1f695f2cafb91",
+    "license": "MIT License",
+    "mods": [
+      {
+        "id": "betterfoliage",
+        "name": "Better Foliage",
+        "version": "",
+        "url": "https://github.com/eerussianguy/Better-Foliage"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/eerussianguy/Better-Foliage/issues",
+    "license_files": []
+  },
+  {
+    "filename": "ContinuityNeoForge-3.0.9+1.21.1.jar",
+    "size": 1031104,
+    "sha256": "c920e1bdfe4aee7fec5217e4638fc15e011be9feb477b61858a74f29af125d69",
+    "license": "LGPL-3.0-only",
+    "mods": [
+      {
+        "id": "continuity",
+        "name": "Continuity: NeoForged",
+        "version": "3.0.9+1.21.1",
+        "url": "https://modrinth.com/mod/continuity-neoforged"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/aspctt/continuity-neoforge/issues",
+    "license_files": [
+      "LICENSE_ContinuityNeoForge"
+    ]
+  },
+  {
+    "filename": "Create Encased-1.21.1-1.10.0-fix1.jar",
+    "size": 3383308,
+    "sha256": "67de80fa384334e75ec087960a3d5bae40226bdea274d5c97995c81431431ed7",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "createcasing",
+        "name": "Create Encased",
+        "version": "1.10.0-fix1",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "CreateDragonsPlus-1.11.9.jar",
+    "size": 1085674,
+    "sha256": "37f05a6775bbe811fe8c2833fa6289a1c704d0b25bdd5f239d343a5c6f62ed8a",
+    "license": "LGPL-3.0-or-later",
+    "mods": [
+      {
+        "id": "create_dragons_plus",
+        "name": "Create: Dragons Plus",
+        "version": "1.11.9",
+        "url": "https://github.com/DragonsPlusMinecraft/CreateDragonsPlus"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/DragonsPlusMinecraft/CreateDragonsPlus/issues",
+    "license_files": [
+      "LICENSE.txt",
+      "LICENSE-CREATE.txt",
+      "LICENSE-PONDER.txt"
+    ]
+  },
+  {
+    "filename": "CreativeCore_NEOFORGE_v2.13.52_mc1.21.1.jar",
+    "size": 1236541,
+    "sha256": "c24e1f6602315ab34f8f01c87760d3a4a682e6d77a6b4880b73cd7e6c80338b9",
+    "license": "LGPL-3.0-only",
+    "mods": [
+      {
+        "id": "creativecore",
+        "name": "CreativeCore",
+        "version": "2.13.52",
+        "url": "https://modrinth.com/mod/creativecore"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/CreativeMD/CreativeCore/issues",
+    "license_files": []
+  },
+  {
+    "filename": "DecorativeBlocks-Reborn-neoforge-1.21.1-6.0.2.jar",
+    "size": 432992,
+    "sha256": "b45af6e2cc1e1d6e78a4ef4a89d256d067c4f3711ce9153e048a2acd2db59dac",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "decorative_blocks",
+        "name": "Decorative Blocks Reborn",
+        "version": "6.0.2",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/bigenergy/Decorative-Blocks-Reborn/issues",
+    "license_files": []
+  },
+  {
+    "filename": "Design-n-Decor-1.21.1-2.2b.jar",
+    "size": 6329899,
+    "sha256": "af0264e8ba44b77744d9a6173b79fcc39758c5b975fbb377d4000e85bfcd2c8f",
+    "license": "MIT & ARR",
+    "mods": [
+      {
+        "id": "dndecor",
+        "name": "Design n' Decor",
+        "version": "2.2b",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/create-design-n-decor"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
+    "size": 28289212,
+    "sha256": "864e70def5b0d54d619b940b66bb2784e91d3f3fc253064fdc1b3fc5786cbfab",
+    "license": "LGPL",
+    "mods": [
+      {
+        "id": "distanthorizons",
+        "name": "Distant Horizons",
+        "version": "3.3.3",
+        "url": "https://modrinth.com/mod/distanthorizons"
+      }
+    ],
+    "issueTrackerURL": "https://gitlab.com/distant-horizons-team/distant-horizons/-/issues",
+    "license_files": [
+      "LICENSE-LOGOS.txt",
+      "LICENSE.LESSER.txt",
+      "LICENSE.txt",
+      "META-INF/maven/org.xerial/sqlite-jdbc/LICENSE",
+      "META-INF/maven/org.xerial/sqlite-jdbc/LICENSE.zentus"
+    ]
+  },
+  {
+    "filename": "ExtendedAE-1.21-2.2.43-neoforge.jar",
+    "size": 5913764,
+    "sha256": "d723ad922d51868eaa393aa6c5439ce21ead37562dc48f29a08ef5828e841838",
+    "license": "LGPL-3.0",
+    "mods": [
+      {
+        "id": "extendedae",
+        "name": "ExtendedAE",
+        "version": "1.21-2.2.43-neoforge",
+        "url": "https://github.com/GlodBlock/ExtendedAE"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "FarmersDelight-1.21.1-1.3.4.jar",
+    "size": 3160490,
+    "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c",
+    "license": "MIT License",
+    "mods": [
+      {
+        "id": "farmersdelight",
+        "name": "Farmer's Delight",
+        "version": "1.3.4",
+        "url": "https://github.com/vectorwing/FarmersDelight"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/vectorwing/FarmersDelight/issues",
+    "license_files": []
+  },
+  {
+    "filename": "ForgeEndertech-1.21.1-12.1.4.0-NeoForge-build.1161.jar",
+    "size": 544461,
+    "sha256": "ebb404e02aeb74424c079c797023967f6ec96c42e25bd08d86b9189f64f51152",
+    "license": "All rights reserved",
+    "mods": [
+      {
+        "id": "forgeendertech",
+        "name": "ForgeEndertech",
+        "version": "12.1.4.0",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/forgeendertech"
+      }
+    ],
+    "issueTrackerURL": "https://www.curseforge.com/minecraft/mc-mods/forgeendertech/issues",
+    "license_files": []
+  },
+  {
+    "filename": "GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+    "size": 90717,
+    "sha256": "59d2a3fb3d6877e43018fd6a2b199d526074a864276a5f49091409a1cdc62fae",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "glitchcore",
+        "name": "GlitchCore",
+        "version": "2.1.0.2",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/Glitchfiend/GlitchCore/issues",
+    "license_files": []
+  },
+  {
+    "filename": "Glodium-Mod-NeoForge-1.21.1.jar",
+    "size": 61377,
+    "sha256": "369e99753df0bdc90a38a8c52df4abb37baf6b18c6ca130af4c7bc75fb160a85",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "glodium",
+        "name": "Glodium",
+        "version": "1.21-2.2-neoforge",
+        "url": "https://github.com/GlodBlock/Glodium"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "Immersive-weathering-V1.0.4-neoforge-beta.jar",
+    "size": 2283529,
+    "sha256": "3290e96d1df45b8e3fbdbc7027f86cdb72b4f3a4e8a26d62ffe2d504c57a3c4d",
+    "license": "LGPL-3.0-or-later",
+    "mods": [
+      {
+        "id": "immersive_weathering",
+        "name": "Immersive Weathering",
+        "version": "1.0.4",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/Ordana/immersive-weathering/issues",
+    "license_files": [
+      "META-INF/LICENSE"
+    ]
+  },
+  {
+    "filename": "InventoryProfilesNext-neoforge-1.21.1-2.2.5.jar",
+    "size": 1295466,
+    "sha256": "05f1b8660f74f543fba61d4ce7cf8632d4c69a95b7c15b1a6fd442be2e397ca6",
+    "license": "AGPL-3",
+    "mods": [
+      {
+        "id": "inventoryprofilesnext",
+        "name": "Inventory Profiles Next",
+        "version": "2.2.5",
+        "url": "https://inventory-profiles-next.github.io/"
+      }
+    ],
+    "issueTrackerURL": "https://discord.gg/23YCxmveUM",
+    "license_files": []
+  },
+  {
+    "filename": "Kiwi-1.21.1-NeoForge-15.8.7.jar",
+    "size": 1539578,
+    "sha256": "f1222ac3773b2814d40ee6e77129bb27a29d82ec76d7a878ba23d3f5f9f8a392",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "kiwi",
+        "name": "Kiwi Library",
+        "version": "${file.jarVersion}",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/kiwi"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "Mekanism-1.21.1-10.7.19.85.jar",
+    "size": 11976009,
+    "sha256": "004dbc9f3106f4d192aeaa1ee1190dd16ec9ca8059ed3d093b80034f4c574f43",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "mekanism",
+        "name": "Mekanism",
+        "version": "10.7.19",
+        "url": "https://aidancbrady.com/mekanism/"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/mekanism/Mekanism/issues",
+    "license_files": []
+  },
+  {
+    "filename": "MekanismGenerators-1.21.1-10.7.19.85.jar",
+    "size": 1114598,
+    "sha256": "0e5783b111e756f27b48c62b2f0e02fff750c77f7985ff809bfadc5f444ba4ac",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "mekanismgenerators",
+        "name": "Mekanism: Generators",
+        "version": "10.7.19",
+        "url": "https://aidancbrady.com/mekanism/"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/mekanism/Mekanism/issues",
+    "license_files": []
+  },
+  {
+    "filename": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+    "size": 73938,
+    "sha256": "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b",
+    "license": "BSD-3-Clause",
+    "mods": [
+      {
+        "id": "mousetweaks",
+        "name": "Mouse Tweaks",
+        "version": "2.26.1",
+        "url": "https://minecraft.curseforge.com/projects/mouse-tweaks"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/YaLTeR/MouseTweaks/issues",
+    "license_files": []
+  },
+  {
+    "filename": "Platform-neoforge-1.21.1-1.4.2.jar",
+    "size": 550771,
+    "sha256": "56f63d73614e35841f6f8ac79d2eb2f7d8b9ff6414272eecac19274644c849ac",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "platform",
+        "name": "Platform",
+        "version": "1.4.2",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/ItsBlackGear/Platform/issues",
+    "license_files": []
+  },
+  {
+    "filename": "Quark-4.1-487.jar",
+    "size": 15594344,
+    "sha256": "2a43e4fa6254aaaf755f4ece5230708a2a6d587d8092d4db3aa53626c7bb67ab",
+    "license": "https://github.com/VazkiiMods/Quark/blob/master/LICENSE.md",
+    "mods": [
+      {
+        "id": "quark",
+        "name": "Quark",
+        "version": "4.1-487",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/VazkiiMods/Quark",
+    "license_files": []
+  },
+  {
+    "filename": "SereneSeasons-neoforge-1.21.1-10.1.0.9.jar",
+    "size": 163020,
+    "sha256": "ce8cf6bd31f70b794fe97d88b4cd2beb45f83387fe20c8dcf39c92121ccaa723",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "sereneseasons",
+        "name": "Serene Seasons",
+        "version": "10.1.0.9",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/Glitchfiend/SereneSeasons/issues",
+    "license_files": []
+  },
+  {
+    "filename": "SnowRealMagic-1.21.1-NeoForge-12.2.2.jar",
+    "size": 3895550,
+    "sha256": "b82fb35b7389d472e074fbc560eb7fbdf9522733f9d11a34036b176fec95a76c",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "snowrealmagic",
+        "name": "Snow! Real Magic!",
+        "version": "${file.jarVersion}",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/snowrealmagic"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "StorageDrawers-neoforge-1.21.1-13.11.4.jar",
+    "size": 1131419,
+    "sha256": "8bdbc98f32f4166061439e8dda346345012788ddebaeb743a3b585d8a0a0fbbc",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "storagedrawers",
+        "name": "Storage Drawers",
+        "version": "13.11.4",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/jaquadro/StorageDrawers/issues",
+    "license_files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "filename": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+    "size": 120365,
+    "sha256": "0c49b5ef447a7f09100e9a210888a7347fbda0aa75322063991f6063b25fe3f9",
+    "license": "LGPLv3",
+    "mods": [
+      {
+        "id": "terrablender",
+        "name": "TerraBlender",
+        "version": "${file.jarVersion}",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/Glitchfiend/TerraBlender/issues",
+    "license_files": []
+  },
+  {
+    "filename": "VS-Sable-HoseConnectors-0.2.2-1.21.1.jar",
+    "size": 2088408,
+    "sha256": "3c856ad8357157749e9ac3f2a3ae9c75113db146af3c510eef5794a17239b758",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "vsfluidlink",
+        "name": "VS Sable Hose Connectors",
+        "version": "0.2.2",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": [
+      "LICENSE.txt"
+    ]
+  },
+  {
+    "filename": "VanillaBackport-neoforge-1.21.1-1.2.2.jar",
+    "size": 63870495,
+    "sha256": "af66aa2458f21c691b5c0feb14439e15c72e14051ed592050df1b6bf8bdeb089",
+    "license": "https://github.com/ItsBlackGear/VanillaBackport/blob/1.20.1/LICENSE.txt",
+    "mods": [
+      {
+        "id": "vanillabackport",
+        "name": "VanillaBackport",
+        "version": "1.2.2",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/ItsBlackGear/VanillaBackport/issues",
+    "license_files": []
+  },
+  {
+    "filename": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
+    "size": 413763,
+    "sha256": "375e0b2f988ab4f5bde182166c0f0b102377adc8f823660c24ade08b0b3cde56",
+    "license": "LGPLv3",
+    "mods": [
+      {
+        "id": "yungsapi",
+        "name": "YUNG's API",
+        "version": "1.21.1-NeoForge-5.1.9",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/yungs-api-neoforge"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/yungnickyoung/YUNGs-Api/issues",
+    "license_files": [
+      "LICENSE_YungsApi"
+    ]
+  },
+  {
+    "filename": "YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar",
+    "size": 609639,
+    "sha256": "5450a64a7036237f449496837e08f3e5b3aa1d7974a10df43944172def75d8ff",
+    "license": "LGPLv3",
+    "mods": [
+      {
+        "id": "betterfortresses",
+        "name": "YUNG's Better Nether Fortresses",
+        "version": "1.21.1-NeoForge-3.1.5",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/yungs-better-nether-fortresses-neoforge"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/yungnickyoung/YUNGs-Better-Fortresses/issues",
+    "license_files": [
+      "LICENSE_YungsBetterNetherFortresses"
+    ]
+  },
+  {
+    "filename": "Zeta-1.1-40.jar",
+    "size": 763725,
+    "sha256": "4f17d1a2b9fd6d18ddb7697aa451db7fb154053b8648f79de279ae0d7e68a2fa",
+    "license": "https://github.com/VazkiiMods/Zeta/blob/master/LICENSE.md",
+    "mods": [
+      {
+        "id": "zeta",
+        "name": "Zeta",
+        "version": "1.1-40",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/VazkiiMods/Zeta",
+    "license_files": []
+  },
+  {
+    "filename": "ae2jeiintegration-1.2.1.jar",
+    "size": 91710,
+    "sha256": "2989c5d762d3f14a58b4db6519daaff81e719dff3445a2b39328948ac23e548b",
+    "license": "LGPL-3.0",
+    "mods": [
+      {
+        "id": "ae2jeiintegration",
+        "name": "AE2 JEI Integration",
+        "version": "1.2.1",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "aero_no_horizon-1.0.4.jar",
+    "size": 438329,
+    "sha256": "8e92cb3c84186134b5579369360dbf010abda8fedf82a9410c5e237c612760cc",
+    "license": "None",
+    "mods": [
+      {
+        "id": "aero_no_horizon",
+        "name": "Aeronautics No Horizon",
+        "version": "1.0.4",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "alexsdelight-1.6.jar",
+    "size": 89430,
+    "sha256": "c2aba998af8e9bf910cb0bc3e43b46e9d8fbdbe77ef731491cee2c23483052db",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "alexsdelight",
+        "name": "Alexs Delight",
+        "version": "1.6",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "alexsmobs-1.22.17.jar",
+    "size": 26620546,
+    "sha256": "6e502855f79e4c9f2a11d560a9b88a3ab295aa378c44b0f0a0dd95f95d0301a6",
+    "license": "GPL-3.0",
+    "mods": [
+      {
+        "id": "alexsmobs",
+        "name": "Alex's Mobs",
+        "version": "1.22.17",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/alexs-mobs"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/Alex-the-666/AlexsMobs/issues",
+    "license_files": []
+  },
+  {
+    "filename": "amendments-1.21-2.2.7-neoforge.jar",
+    "size": 1212703,
+    "sha256": "352d8d9752d9a3ca66a976535d28d622d21b8a1ec58d1876a3f34dbda6eb3253",
+    "license": "Supplementaries Team License v.1.5",
+    "mods": [
+      {
+        "id": "amendments",
+        "name": "Amendments",
+        "version": "1.21-2.2.7",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/MehVahdJukaar/amendments/issues",
+    "license_files": [
+      "LICENSE_Amendments.md"
+    ]
+  },
+  {
+    "filename": "another_furniture-neoforge-4.0.3.jar",
+    "size": 2422436,
+    "sha256": "a416cb33333d7a489c7a7314e918f564787838630b014c281b83adde014457d0",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "another_furniture",
+        "name": "Another Furniture",
+        "version": "4.0.3",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "appliedenergistics2-19.2.18.jar",
+    "size": 8236552,
+    "sha256": "df15a07f86ca1ca93aa66373f9d5d84dd3d4586631fceb38f4fbc85dad591e39",
+    "license": "See GitHub repository for details",
+    "mods": [
+      {
+        "id": "ae2",
+        "name": "Applied Energistics 2",
+        "version": "19.2.18",
+        "url": "https://appliedenergistics.org"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/AppliedEnergistics/Applied-Energistics-2/issues",
+    "license_files": []
+  },
+  {
+    "filename": "architectury-13.0.11-neoforge.jar",
+    "size": 584734,
+    "sha256": "9cc92f2c09533fc5482c60f993bd891c655a0e32b637037cdcb7c2b23adedeeb",
+    "license": "GNU LGPLv3",
+    "mods": [
+      {
+        "id": "architectury",
+        "name": "Architectury",
+        "version": "13.0.11",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/shedaniel/architectury/issues",
+    "license_files": []
+  },
+  {
+    "filename": "athena-neoforge-1.21.1-4.0.6.jar",
+    "size": 99944,
+    "sha256": "43699885bbce3343916d4c5c4940cf0e3f9f6f02fdeb46e8655e121b42282ec5",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "athena",
+        "name": "Athena",
+        "version": "4.0.6",
+        "url": "https://modrinth.com/mod/athena-ctm"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/terrarium-earth/athena/issues",
+    "license_files": []
+  },
+  {
+    "filename": "azimuth-1.4.10.jar",
+    "size": 143818,
+    "sha256": "e9f56d10a6ae56c8d02d2e9e1668c7b70d545d8e20cf4972f0710e9b01989d8a",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "azimuth",
+        "name": "Azimuth",
+        "version": "1.4.10",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "balm-neoforge-1.21.1-21.0.66.jar",
+    "size": 783793,
+    "sha256": "6be660e1f6d169553bf44f66d4f78bb9e96a1d66ce108d9608819e3ce6bfba34",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "balm",
+        "name": "Balm",
+        "version": "21.0.66",
+        "url": "https://mods.twelveiterations.com/"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/TwelveIterations/Balm/issues",
+    "license_files": [
+      "LICENSE_Balm"
+    ]
+  },
+  {
+    "filename": "bellsandwhistles-0.4.7-1.21.1.jar",
+    "size": 193619,
+    "sha256": "a438cf2ea3a05120e12342484f1e12ca11526fbf4195d259ce1d7df8a9b3ffca",
+    "license": "GPL-3.0",
+    "mods": [
+      {
+        "id": "bellsandwhistles",
+        "name": "Create: Bells & Whistles",
+        "version": "0.4.7-1.21.1",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "betterarcheology-neoforge-1.21.1-1.3.9.jar",
+    "size": 3106751,
+    "sha256": "b972bf4f95bfc48103a0f8e2112d565703cff2bd9cdb0f016caf159febb6986c",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "betterarcheology",
+        "name": "Better Archeology",
+        "version": "1.21.1-1.3.9",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/Pandarix/BetterArcheology-MultiLoaded/issues",
+    "license_files": []
+  },
+  {
+    "filename": "biomereplacer-2.1-hippo-neo.jar",
+    "size": 212926,
+    "sha256": "7463ef48ebeff961753f637e0eedb0190a3351f23f0309cada3636ad07cac5f0",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "biome_replacer",
+        "name": "Biome Replacer",
+        "version": "2.1-hippo",
+        "url": "https://modrinth.com/mod/biome-replacer"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/WerDei/Biome-Replacer/issues",
+    "license_files": []
+  },
+  {
+    "filename": "biomespawnpoint-1.21.1-2.4.jar",
+    "size": 48170,
+    "sha256": "095ad84f4366ccb82809c1b466d63d8b6f6ebe9acd8e20e734725a01f5190e40",
+    "license": "All rights reserved",
+    "mods": [
+      {
+        "id": "biomespawnpoint",
+        "name": "Biome Spawn Point",
+        "version": "2.4",
+        "url": "https://serilum.com/mod/biome-spawn-point"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/Serilum/.issue-tracker/labels/Mod:%20Biome%20Spawn%20Point",
+    "license_files": []
+  },
+  {
+    "filename": "bits_n_bobs-2.3.5.jar",
+    "size": 2433531,
+    "sha256": "3e1647383c6ed1d629b6f20210179d5870bcbf8ba2a2a0ec58af69b53513db68",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "bits_n_bobs",
+        "name": "Create Bits 'n' Bobs",
+        "version": "2.3.5",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "blockui-1.0.209-1.21.1.jar",
+    "size": 468001,
+    "sha256": "eec023231b21a606306cac6c588b5b07f51741f5e5bc831dba709d52332b82ab",
+    "license": "GPL3",
+    "mods": [
+      {
+        "id": "blockui",
+        "name": "UI Library Mod",
+        "version": "1.0.209-1.21.1",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/ldtteam/BlockUI/issues/new/choose",
+    "license_files": []
+  },
+  {
+    "filename": "chipped-neoforge-1.21.1-4.0.2.jar",
+    "size": 15020578,
+    "sha256": "18ac6fd6b30db4922ccc6ee8bea5b113f69587505b7529834f37ace506427291",
+    "license": "Terrarium License",
+    "mods": [
+      {
+        "id": "chipped",
+        "name": "Chipped",
+        "version": "4.0.2",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/chipped"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/terrarium-earth/chipped/issues",
+    "license_files": []
+  },
+  {
+    "filename": "chunkloaders-1.2.9-neoforge-mc1.21.jar",
+    "size": 146058,
+    "sha256": "6802c2b7ea859711462f64114c9e7ff4352a92c844a9a8f195056c8383a29147",
+    "license": "All rights reserved",
+    "mods": [
+      {
+        "id": "chunkloaders",
+        "name": "Chunk Loaders",
+        "version": "1.2.9",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/chunk-loaders"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/SuperMartijn642/ChunkLoaders/issues",
+    "license_files": []
+  },
+  {
+    "filename": "citadel-1.21.1-2.7.6.jar",
+    "size": 3028943,
+    "sha256": "9e12468c49e5a95b7adbf22b3b4d05bc55565989b89c40b985cd73bdfe63c3c2",
+    "license": "GNU LESSER GENERAL PUBLIC LICENSE",
+    "mods": [
+      {
+        "id": "citadel",
+        "name": "Citadel",
+        "version": "2.7.6",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "cloth-config-15.0.140-neoforge.jar",
+    "size": 1163890,
+    "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4",
+    "license": "GNU LGPLv3",
+    "mods": [
+      {
+        "id": "cloth_config",
+        "name": "Cloth Config v15 API",
+        "version": "15.0.140",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/architectury/ClothConfig/issues/",
+    "license_files": [
+      "LICENSE.md"
+    ]
+  },
+  {
+    "filename": "collective-1.21.1-8.73.jar",
+    "size": 1341020,
+    "sha256": "b4db75bc821b8b06eed302ef53eee52c52c1caa657615f4e31ea24b7ff56edd5",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "collective",
+        "name": "Collective",
+        "version": "8.73",
+        "url": "https://serilum.com/mod/collective"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/Serilum/.issue-tracker/labels/Library:%20Collective",
+    "license_files": []
+  },
+  {
+    "filename": "colorwheel-neoforge-1.3.2-mc1.21.1.jar",
+    "size": 515142,
+    "sha256": "6f881290ff7f71e36bba189d87c31fb104c668f01aac19ac0d003fac3cc1cd5f",
+    "license": "LGPLv3",
+    "mods": [
+      {
+        "id": "colorwheel",
+        "name": "Colorwheel",
+        "version": "1.3.2+mc1.21.1",
+        "url": "https://djefrey.github.io/colorwheel/"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/djefrey/Colorwheel/issues",
+    "license_files": []
+  },
+  {
+    "filename": "copycats-3.0.9+mc.1.21.1-neoforge.jar",
+    "size": 1799381,
+    "sha256": "d1efdd8688af6603dff9425299ac4547ef56a7d5cfee757716ead7853276694e",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "copycats",
+        "name": "Create: Copycats+",
+        "version": "3.0.9+mc.1.21.1-neoforge",
+        "url": "https://github.com/copycats-plus/copycats"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/copycats-plus/copycats/issues",
+    "license_files": []
+  },
+  {
+    "filename": "create-1.21.1-6.0.10.jar",
+    "size": 19123767,
+    "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+    "license": "Read attached LICENSE.md",
+    "mods": [
+      {
+        "id": "create",
+        "name": "Create",
+        "version": "6.0.10",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/create"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/Creators-of-Create/Create/issues",
+    "license_files": [
+      "LICENSE.md_create-1.21.1"
+    ]
+  },
+  {
+    "filename": "create-aeronautics-bundled-1.21.1-1.3.2.jar",
+    "size": 33123131,
+    "sha256": "a3f330d4757640f8715d991a43eedb826e4d0e51558d859c843ae6693bd35f1e",
+    "license": "Read attached LICENSE.md",
+    "mods": [
+      {
+        "id": "aeronautics_bundled",
+        "name": "Create Aeronautics",
+        "version": "1.3.2",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": [
+      "LICENSE.md"
+    ]
+  },
+  {
+    "filename": "create-enchantment-industry-2.5.4b.jar",
+    "size": 1607432,
+    "sha256": "0230b4dfa5af59bc91aef6a26f13165aeeec7026969ce39c823fc3d198e2241d",
+    "license": "LGPL-3.0-or-later",
+    "mods": [
+      {
+        "id": "create_enchantment_industry",
+        "name": "Create: Enchantment Industry",
+        "version": "2.5.4b",
+        "url": "https://github.com/DragonsPlusMinecraft/CreateEnchantmentIndustry"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/DragonsPlusMinecraft/CreateEnchantmentIndustry/issues",
+    "license_files": [
+      "LICENSE.txt"
+    ]
+  },
+  {
+    "filename": "create-new-age-1.2.0+neoforge-mc1.21.1.jar",
+    "size": 1644485,
+    "sha256": "a217ea21ccc8364e99d86777e519436bc7c94516df9737ad0103047e48a44717",
+    "license": "BSD-3-Clause",
+    "mods": [
+      {
+        "id": "create_new_age",
+        "name": "Create: New Age",
+        "version": "1.2.0+mc1.21.1",
+        "url": "https://antarcticgardens.org/"
+      }
+    ],
+    "issueTrackerURL": "https://gitlab.com/antarcticgardens/create-new-age",
+    "license_files": []
+  },
+  {
+    "filename": "create-stuff-additions1.21.1_v2.1.4b.jar",
+    "size": 1347181,
+    "sha256": "4aee9a1af2754609ab31bfebf13dc0d7d648e61e440232dbf9bb3459941e23d5",
+    "license": "Academic Free License v3.0",
+    "mods": [
+      {
+        "id": "create_sa",
+        "name": "Create Stuff 'N Additions",
+        "version": "2.1.4.",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/create-stuff-additions"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "create_aeronautics_automated_logistics-0.7.0.jar",
+    "size": 1766088,
+    "sha256": "a7f1519f19b54363de387381e0e37192e0a5929c5f72d8e778425c1a39496956",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "create_aeronautics_automated_logistics",
+        "name": "Create Aeronautics: Automated Logistics",
+        "version": "0.7.0",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "create_aeronautics_transmission_linkage-0.2.9.jar",
+    "size": 736565,
+    "sha256": "2b1015c61e66e6e9df0e74e819e2797882b9ca246afc431984858fce95752c41",
+    "license": "CC-BY-NC-4.0",
+    "mods": [
+      {
+        "id": "aeronautics_utility_objects",
+        "name": "Create Aeronautics: Transmission & Linkage",
+        "version": "0.2.9",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "filename": "create_connected-1.3.3-mc1.21.1.jar",
+    "size": 6786783,
+    "sha256": "0c5eb9ffb5c8d71e6e2a39023feb85c51adfb10d38949bc47c4abbd53b351a4f",
+    "license": "GNU Affero General Public License v3.0",
+    "mods": [
+      {
+        "id": "create_connected",
+        "name": "Create: Connected",
+        "version": "1.3.3-mc1.21.1",
+        "url": "https://github.com/hlysine/create_connected"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/hlysine/create_connected/issues",
+    "license_files": []
+  },
+  {
+    "filename": "create_mobile_packages-1.21.1-0.7.8.jar",
+    "size": 623172,
+    "sha256": "74a03a7d8112fd9a93d163ce73f34f43b4a0e44f2df6c595cc7ba1a24b40d095",
+    "license": "MIT License",
+    "mods": [
+      {
+        "id": "create_mobile_packages",
+        "name": "Create: Mobile Packages",
+        "version": "0.7.8",
+        "url": "https://github.com/timplay33/Create-Mobile-Packages"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "create_radar-5.0.3-1.21.1.jar",
+    "size": 5695511,
+    "sha256": "fb493b9a6f4306f27c991d9e521a5f9832d98f9bf8666da03ab201da57514028",
+    "license": "custom",
+    "mods": [
+      {
+        "id": "create_radar",
+        "name": "Create: Radars",
+        "version": "5.0.3-1.21.1",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "create_ultimate_factory-2.2.4-neoforge-1.21.1.jar",
+    "size": 235239,
+    "sha256": "b95dcdd43c859eaf1825f33b2b4c42226187a1e875d368b0b24ed0be1e0fa1b0",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "create_ultimate_factory",
+        "name": "Create: Ultimate Factory",
+        "version": "2.2.4",
+        "url": "https://www.curseforge.com/members/robinfrt/projects"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "create_vibrant_vaults-0.3.2.jar",
+    "size": 2687938,
+    "sha256": "cebf5d1d1793fbfc2ee25b63d6f929910ad04ff72da5c1a6987d33961708cff1",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "create_vibrant_vaults",
+        "name": "Create: Vibrant Vaults",
+        "version": "0.3.2",
+        "url": "https://github.com/ZLT9/create-vibrant-vaults"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/ZLT9/create-vibrant-vaults/issues",
+    "license_files": []
+  },
+  {
+    "filename": "createaddition-neoforge-1.21.1-1.6.0.jar",
+    "size": 1661802,
+    "sha256": "41876c3780b70365a1848994d146a73423cc19fbe86485885795d9e7d855e7e9",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "createaddition",
+        "name": "Create Crafts & Additions",
+        "version": "1.6.0",
+        "url": "https://github.com/mrh0/createaddition"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/mrh0/createaddition/issues",
+    "license_files": []
+  },
+  {
+    "filename": "createadditionallogistics-1.21.1-1.4.5.jar",
+    "size": 953230,
+    "sha256": "f7bf95504c3bf293464b883c989354dd643d559de5bfcad4a23fed4144592d6a",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "createadditionallogistics",
+        "name": "Create: Additional Logistics",
+        "version": "1.4.5",
+        "url": "https://modrinth.com/mod/create-additional-logistics"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/KhloeLeclair/CreateAdditionalLogistics/issues",
+    "license_files": []
+  },
+  {
+    "filename": "createappliedkinetics-1.5.3-1.21.1.jar",
+    "size": 65199,
+    "sha256": "ec27fbb014e262f4e1a6578c088ddb46ff162b8c6c407c6dde9558362e941c76",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "createappliedkinetics",
+        "name": "Create: Applied Kinetics",
+        "version": "1.5.3-1.21.1",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "createbigcannons-5.11.7+mc.1.21.1.jar",
+    "size": 3771506,
+    "sha256": "ea017ab94637032d039899d88404838d173fa0e6286657cae6a6c3af459e87ca",
+    "license": "MIT and CC BY-NC-SA (see github for details)",
+    "mods": [
+      {
+        "id": "createbigcannons",
+        "name": "Create Big Cannons",
+        "version": "5.11.7",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/Cannoneers-of-Create/CreateBigCannons/issues",
+    "license_files": []
+  },
+  {
+    "filename": "createcobblestone-1.5.0+neoforge-1.21.1-153.jar",
+    "size": 573391,
+    "sha256": "a2c8bffb1ebd3fcc0f381a6be498bc16c6990bd31bff1f5c0852ffe5ed35eaf4",
+    "license": "CC0 1.0 Universal",
+    "mods": [
+      {
+        "id": "createcobblestone",
+        "name": "Create cobblestone",
+        "version": "1.5.0+neoforge-1.21.1-153",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/StickyPiston-development/CreateCobblestone/issues",
+    "license_files": []
+  },
+  {
+    "filename": "createdeco-2.1.3.jar",
+    "size": 3328498,
+    "sha256": "edacf1ad0bd6b9f1667d711650dc0cde604356d91caca7ca1ec428c2f9400c6e",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "createdeco",
+        "name": "Create Deco",
+        "version": "2.1.3",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/talrey/CreateDeco/",
+    "license_files": []
+  },
+  {
+    "filename": "createendertransmission-2.1.1-1.21.1.jar",
+    "size": 84366,
+    "sha256": "13f237796ba51312a385ebd55b252c55598d49bcf677ea68f0bfb9bd88c23b63",
+    "license": "All Right Reserved",
+    "mods": [
+      {
+        "id": "createendertransmission",
+        "name": "Create Ender Transmission",
+        "version": "2.1.1-1.21.1",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "createpropulsion-1.1.5.jar",
+    "size": 1707765,
+    "sha256": "5525a3a0c8b1c476cbc467d021e9d1492b58c78de31ed269eb04f169d42db0a1",
+    "license": "MIT License",
+    "mods": [
+      {
+        "id": "createpropulsion",
+        "name": "Create Propulsion: Simulated",
+        "version": "1.1.5",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/create-propulsion-simulated"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "cristellib-neoforge-1.21.1-3.1.7.jar",
+    "size": 583525,
+    "sha256": "11e05dbc97bd3fe1790bd6361747240e314c1dbf40b590ea20cc691dc8396c38",
+    "license": "CC BY-NC-ND 4.0",
+    "mods": [
+      {
+        "id": "cristellib",
+        "name": "Cristel Lib",
+        "version": "3.1.7",
+        "url": "https://modrinth.com/mod/cristel-lib"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "filename": "curios-neoforge-9.5.1+1.21.1.jar",
+    "size": 410690,
+    "sha256": "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde",
+    "license": "LGPL-3.0-or-later",
+    "mods": [
+      {
+        "id": "curios",
+        "name": "Curios API",
+        "version": "9.5.1+1.21.1",
+        "url": "https://github.com/TheIllusiveC4/Curios"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/TheIllusiveC4/Curios/issues",
+    "license_files": [
+      "LICENSE",
+      "COPYING",
+      "COPYING.LESSER"
+    ]
+  },
+  {
+    "filename": "domum-ornamentum-1.0.231-main.jar",
+    "size": 1143596,
+    "sha256": "04c0c902bdbcbd48e38bee5a323907ae0b7b7db4ff4a3e4da7c45334b65610a1",
+    "license": "GPL3",
+    "mods": [
+      {
+        "id": "domum_ornamentum",
+        "name": "Domum Ornamentum",
+        "version": "${file.jarVersion}",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/ldtteam/Domum-Ornamentum/issues/new/choose",
+    "license_files": []
+  },
+  {
+    "filename": "ends_delight-2.6.1+neoforge.1.21.1.jar",
+    "size": 258124,
+    "sha256": "030593aa0957520b114c7ab36532cbf3c63c02d7d1bff86331b8bd9fc4145c4e",
+    "license": "MIT License",
+    "mods": [
+      {
+        "id": "ends_delight",
+        "name": "End's Delight",
+        "version": "2.6.1+neoforge.1.21.1",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "fallingtrees-neoforge-1.21.1-0.14.0.jar",
+    "size": 4086627,
+    "sha256": "9d38cbc6e3e6bb5a2d909d816be3ecfd011f52d8f78589d28f2acb8822737d97",
+    "license": "GNU GPLv3",
+    "mods": [
+      {
+        "id": "fallingtrees",
+        "name": "Panda's Falling Trees",
+        "version": "0.14.0",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/ThePandaOliver/Pandas-Falling-Trees",
+    "license_files": [
+      "LICENSE.md"
+    ]
+  },
+  {
+    "filename": "fishermans_haven-3.0507-neoforge-1.21.1.jar",
+    "size": 949448,
+    "sha256": "bd923568d96b9497c0f1af26ab0e621e55168b21dc066b0d444f911a3909927d",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "fishermans_haven",
+        "name": "Fisherman's Haven",
+        "version": "3.0507",
+        "url": "https://curseforge.com/minecraft/mc-mods/fishermans-haven"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "framework-neoforge-1.21.1-0.13.19-signed.jar",
+    "size": 462399,
+    "sha256": "5ff7eafbb6c33702de71529c06003929199cdda7cefe9371e42ed90d62adcc95",
+    "license": "LGPLv2.1",
+    "mods": [
+      {
+        "id": "framework",
+        "name": "Framework",
+        "version": "0.13.19",
+        "url": "https://mrcrayfish.com/mods?id=framework"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": [
+      "LICENSE_framework"
+    ]
+  },
+  {
+    "filename": "ftb-library-neoforge-2101.1.40.jar",
+    "size": 1643436,
+    "sha256": "d97d8ae91b5049406f1bac5634ecbceafe7ff0f00e850047792deef4aec05d50",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "ftblibrary",
+        "name": "FTB Library",
+        "version": "2101.1.40",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://go.ftb.team/support-mod-issues",
+    "license_files": []
+  },
+  {
+    "filename": "ftb-quests-neoforge-2101.1.39.jar",
+    "size": 1670999,
+    "sha256": "40f9bea7bb96e8129303b0dc1b9e47b38234f52018ff332f967be03df07a466e",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "ftbquests",
+        "name": "FTB Quests",
+        "version": "2101.1.39",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/FTBTeam/FTB-Mods-Issues/issues",
+    "license_files": []
+  },
+  {
+    "filename": "ftb-teams-neoforge-2101.1.12.jar",
+    "size": 308430,
+    "sha256": "b3f33436070b7ae4a706280561f1d2f1d1eb1a089cb13ec9851e99646165aed2",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "ftbteams",
+        "name": "FTB Teams",
+        "version": "2101.1.12",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://go.ftb.team/support-mod-issues",
+    "license_files": []
+  },
+  {
+    "filename": "ftb-xmod-compat-neoforge-21.1.14.jar",
+    "size": 149952,
+    "sha256": "143c79710af4e17dbff7bb933f2e17c667091353e188e5d53fdaab4220a5ff64",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "ftbxmodcompat",
+        "name": "FTB XMod Compat",
+        "version": "21.1.14",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "fusion-1.3.16-neoforge-mc1.21.1.jar",
+    "size": 947335,
+    "sha256": "29920a6838f4f942947d208349480d7f5737f9fac6411c6eac5f3e824a438048",
+    "license": "All rights reserved",
+    "mods": [
+      {
+        "id": "fusion",
+        "name": "Fusion",
+        "version": "1.3.16",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/fusion-connected-textures"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/SuperMartijn642/Fusion/issues",
+    "license_files": []
+  },
+  {
+    "filename": "geckolib-neoforge-1.21.1-4.9.4.jar",
+    "size": 639063,
+    "sha256": "5f5d93386b6a660439a77c5cfda67b47a957864a3a6462a015bcc8402bfbb5b3",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "geckolib",
+        "name": "GeckoLib 4",
+        "version": "4.9.4",
+        "url": "http://geckolib.com/"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/bernie-g/geckolib/issues",
+    "license_files": []
+  },
+  {
+    "filename": "guideme-21.1.1.jar",
+    "size": 9291675,
+    "sha256": "8803bcfb02241e34217e189841c305e43cb38ccf229af803801fbe8df72e7711",
+    "license": "See GitHub repository for details",
+    "mods": [
+      {
+        "id": "guideme",
+        "name": "GuideME",
+        "version": "21.1.1",
+        "url": "https://github.com/AppliedEnergistics/GuideME/"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": [
+      "META-INF/LICENSE.txt"
+    ]
+  },
+  {
+    "filename": "handcrafted-neoforge-1.21.1-4.0.3.jar",
+    "size": 7132842,
+    "sha256": "6f2a776fb28ed07d370899814e5e711fbeebe31396097d78a3b550439b364948",
+    "license": "Terrarium Licence",
+    "mods": [
+      {
+        "id": "handcrafted",
+        "name": "Handcrafted",
+        "version": "4.0.3",
+        "url": "https://modrinth.com/mod/handcrafted"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/terrarium-earth/handcrafted/issues",
+    "license_files": []
+  },
+  {
+    "filename": "interiors-1.21.1-neoforge-0.6.1.jar",
+    "size": 486912,
+    "sha256": "0d1326fb8b67623ae1c69a63b788dcdcecaf8df400c7d8e5e55ace79a5166fe5",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "interiors",
+        "name": "Create: Interiors",
+        "version": "0.6.1",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/interiors"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/aesefficio/CreateInteriorsMod/issues",
+    "license_files": []
+  },
+  {
+    "filename": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+    "size": 2540723,
+    "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314",
+    "license": "LGPL-3.0-only",
+    "mods": [
+      {
+        "id": "iris",
+        "name": "Iris",
+        "version": "1.8.14-beta.1+mc1.21.1",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "jei-1.21.1-neoforge-19.64.0.454.jar",
+    "size": 2375741,
+    "sha256": "a3bff17187be70220c6d6c6f5d7f3571fcf4b9c0fe550708c8c8c0bab324e934",
+    "license": "The MIT License (MIT)",
+    "mods": [
+      {
+        "id": "jei",
+        "name": "Just Enough Items",
+        "version": "19.64.0.454",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/jei"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/mezz/JustEnoughItems/issues?q=is%3Aissue",
+    "license_files": []
+  },
+  {
+    "filename": "kotlinforforge-5.12.0-all.jar",
+    "size": 7279264,
+    "sha256": "2785a4dd6de5c6c56065fd8eb789c82771bd2ee773c30794c23160a3b2c39139",
+    "license": "UNKNOWN",
+    "mods": [],
+    "license_files": []
+  },
+  {
+    "filename": "kubejs-neoforge-2101.7.2-build.381.jar",
+    "size": 2295092,
+    "sha256": "07d8cb7ac1f7ef81f17ae00bfd84c92c18ac0398e83e64a27d91717969316bc0",
+    "license": "GNU LGPLv3",
+    "mods": [
+      {
+        "id": "kubejs",
+        "name": "KubeJS",
+        "version": "2101.7.2-build.381",
+        "url": "https://kubejs.com"
+      }
+    ],
+    "issueTrackerURL": "https://kubejs.com/support?source=kubejs&mc=2101&loader=neoforge",
+    "license_files": []
+  },
+  {
+    "filename": "lambdynamiclights-4.8.11+1.21.1.jar",
+    "size": 2023375,
+    "sha256": "913b0358b1031828f1e060ea0ee361232dc2a1c82464f488a0a920739ce7c763",
+    "license": "Lambda License",
+    "mods": [
+      {
+        "id": "lambdynlights",
+        "name": "LambDynamicLights",
+        "version": "4.8.11+1.21.1",
+        "url": "https://lambdaurora.dev/projects/lambdynamiclights"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/LambdAurora/LambDynamicLights/issues",
+    "license_files": [
+      "LICENSE_lambdynamiclights"
+    ]
+  },
+  {
+    "filename": "let_it_walk-0.1.4.jar",
+    "size": 725535,
+    "sha256": "23e68743799d7239c90773450ff0fb00f16e6d483c446f71b1e716ef36ee5b2e",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "let_it_walk",
+        "name": "Let it Walk!",
+        "version": "0.1.4",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "letsdo-camping-neoforge-2.1.6.jar",
+    "size": 1346314,
+    "sha256": "6d834e61ead4f41f0200a787540503a81aa0bdac3825fc3afc79c085e48dbc06",
+    "license": "Custom",
+    "mods": [
+      {
+        "id": "camping",
+        "name": "[Let's Do] Camping",
+        "version": "2.1.6",
+        "url": "https://www.lets-do.ch"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/satisfyu/Let-s-Do-Hub",
+    "license_files": []
+  },
+  {
+    "filename": "letsdo-farm_and_charm-neoforge-1.1.29.jar",
+    "size": 3414667,
+    "sha256": "cf5e8db36245a2d0644df364151b2b19494b4620a1b82d9e3d20eb62c1253f5f",
+    "license": "Custom",
+    "mods": [
+      {
+        "id": "farm_and_charm",
+        "name": "[Let's Do] Farm & Charm",
+        "version": "1.1.29",
+        "url": "https://www.lets-do.ch"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/satisfyu/Let-s-Do-Hub",
+    "license_files": []
+  },
+  {
+    "filename": "letsdo-wildernature-neoforge-1.1.4.jar",
+    "size": 2110757,
+    "sha256": "abbfd7b517d09adbc99e94c785299748e568ad59fb9be632c80832d3b9c51f84",
+    "license": "Custom",
+    "mods": [
+      {
+        "id": "wildernature",
+        "name": "[Let's Do] Wilder Nature",
+        "version": "1.1.4",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "libIPN-neoforge-1.21.1-6.6.3.jar",
+    "size": 626146,
+    "sha256": "98f061ba69d31764fa10ab7810ca49062633e107a6b261ba3b66dc25ba5fef7b",
+    "license": "AGPL-3",
+    "mods": [
+      {
+        "id": "libipn",
+        "name": "libIPN",
+        "version": "6.6.3",
+        "url": "https://github.com/blackd/libIPN"
+      }
+    ],
+    "issueTrackerURL": "https://discord.gg/23YCxmveUM",
+    "license_files": [
+      "META-INF/LICENSE"
+    ]
+  },
+  {
+    "filename": "lightmanscurrency-1.21-2.3.0.6.jar",
+    "size": 8073221,
+    "sha256": "eab499cef7a837020e16ce61493ff07d15fd5b43e54e18a77bfa6c4ffcea05f4",
+    "license": "Apache License 2.0",
+    "mods": [
+      {
+        "id": "lightmanscurrency",
+        "name": "Lightman's Currency",
+        "version": "1.21-2.3.0.6",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/Lightman314/LightmansCurrency/issues",
+    "license_files": []
+  },
+  {
+    "filename": "linearbearing-1.3.5.jar",
+    "size": 203626,
+    "sha256": "29563cdb52a82ac7d8b3aca823cd47a15c443e06314df06ca1a635ae9e91a253",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "linearbearing",
+        "name": "LinearBearing",
+        "version": "1.3.5",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "linearbearingsfix-1.0.3.jar",
+    "size": 28688,
+    "sha256": "04afaaaf62951fc4cccfbb4468572fea2a876a6b5e872a6c60545d171fb21976",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "linearbearingsfix",
+        "name": "Linear Bearings Fix",
+        "version": "1.0.3",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "lithostitched-1.7.13-neoforge-21.1.jar",
+    "size": 852541,
+    "sha256": "a90b1d485b138328ceaa156b7897b0829eb1ee1522b997870a53129ae65e5512",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "lithostitched",
+        "name": "Lithostitched",
+        "version": "1.7.13",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "mcw-doors-1.1.5-mc1.21.1neoforge.jar",
+    "size": 1190404,
+    "sha256": "87261e309f5e10c9910169d5acbba613cab3a2d2270698b0bd47e657a45b0518",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "mcwdoors",
+        "name": "Macaw's Doors",
+        "version": "1.1.5",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-doors"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "mcw-furniture-3.4.1-mc1.21.1neoforge.jar",
+    "size": 2080436,
+    "sha256": "819fda8059b210e9de8b9275c8b8e0d931054af5a5ad47771c72d9fd4ab85e88",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "mcwfurnitures",
+        "name": "Macaw's Furniture",
+        "version": "3.4.1",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-furniture"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "mcw-holidays-1.1.2-mc1.21.1neoforge.jar",
+    "size": 1012915,
+    "sha256": "f972b8d62ce77539129015732eb2e2d2d600cc036bf2cfbd7491b9d66e199350",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "mcwholidays",
+        "name": "Macaw's Holidays",
+        "version": "1.1.2",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-holidays"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "mcw-lights-1.1.5-mc1.21.1neoforge.jar",
+    "size": 525744,
+    "sha256": "b27cd68a7673874b0f6d765bdef2a022666cc07ca0e5057209a16d1a535da9e4",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "mcwlights",
+        "name": "Macaw's Lights and Lamps",
+        "version": "1.1.5",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-lights-and-lamps"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar",
+    "size": 673871,
+    "sha256": "e4b0e5a5b67decc2285e71f017fb4f60284796fa0838de3edeaf6b7cb0395735",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "mcwfences",
+        "name": "Macaw's Fences and Walls",
+        "version": "1.2.1",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-fences-and-walls"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "mcw-mcwpaths-1.1.1-mc1.21.1neoforge.jar",
+    "size": 777742,
+    "sha256": "f04b51518f75c8a7d5fe1be5589dbcb8a7b0d4f67373ca903578804d971b1286",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "mcwpaths",
+        "name": "Macaw's Paths and Pavings",
+        "version": "1.1.1",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-paths-and-pavings"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "mcw-mcwstairs-1.0.2-mc1.21.1neoforge.jar",
+    "size": 529082,
+    "sha256": "177fe382ff22caa14983d862ead2717321315a5e4afa778d245e9acd2f61608d",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "mcwstairs",
+        "name": "Macaw's Stairs and Balconies",
+        "version": "1.0.2",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-stairs"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar",
+    "size": 1261268,
+    "sha256": "8970c40ec622edd34c9b055226b403af08ab441c77303a6dc625ae18005f8184",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "mcwwindows",
+        "name": "Macaw's Windows",
+        "version": "2.4.2",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-windows"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "mcw-paintings-1.1.0-mc1.21.1neoforge.jar",
+    "size": 179058,
+    "sha256": "fddf73508f3c98cadd9b3c1fe08d792141eb3db7f89134cf313ed175c3ba031c",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "mcwpaintings",
+        "name": "Macaw's Paintings",
+        "version": "1.1.0",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-paintings"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "mcw-roofs-2.3.2-mc1.21.1neoforge.jar",
+    "size": 1784829,
+    "sha256": "25c79def993a24b05b0f8494ee9417717d469bc000d5ed7c219b47dcc3b3e9c8",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "mcwroofs",
+        "name": "Macaw's Roofs",
+        "version": "2.3.2",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-roofs"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "mcw-trapdoors-1.1.5-mc1.21.1neoforge.jar",
+    "size": 572870,
+    "sha256": "1408d46bc2e7515b25b4da8393f8dbb3d79bcd9fb6d51fcf26fe84734c2597af",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "mcwtrpdoors",
+        "name": "Macaw's Trapdoors",
+        "version": "1.1.5",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-trapdoors"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "minecolonies-1.1.1403-1.21.1.jar",
+    "size": 78325447,
+    "sha256": "c8d4373ffc8a76638c8edf2bb6716f9209599032209c48d0d559b787f69a0561",
+    "license": "GPL3",
+    "mods": [
+      {
+        "id": "minecolonies",
+        "name": "MineColonies",
+        "version": "1.1.1403-1.21.1",
+        "url": "https://minecolonies.com"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/ldtteam/minecolonies/issues/new/choose",
+    "license_files": [
+      "assets/minecolonies/LICENSE"
+    ]
+  },
+  {
+    "filename": "moonlight-1.21.1-3.7.2-neoforge.jar",
+    "size": 2299162,
+    "sha256": "4a9f15108607cc70273f8a0b6eb24e1e99af8eef44bc3ae8681767ca7ce21b0f",
+    "license": "Supplementaries Team License v.1.5",
+    "mods": [
+      {
+        "id": "moonlight",
+        "name": "Moonlight Lib",
+        "version": "1.21.1-3.7.2",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/MehVahdJukaar/moonlight/issues",
+    "license_files": [
+      "LICENSE_Moonlight Lib.md"
+    ]
+  },
+  {
+    "filename": "multipiston-1.2.58-1.21.1.jar",
+    "size": 34139,
+    "sha256": "7ca26db4648589b7f76694c249d5096c0c0afb7615fe6adf9f638c6c825c15e7",
+    "license": "GPL3",
+    "mods": [
+      {
+        "id": "multipiston",
+        "name": "Multi-Piston",
+        "version": "1.2.58-1.21.1",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/ldtteam/Piston-Unlimited/issues/new/choose",
+    "license_files": []
+  },
+  {
+    "filename": "naturalist-2.0.7-neoforge-1.21.1.jar",
+    "size": 11347884,
+    "sha256": "2740593710eba0a917f862e535f3e2ef06c39ccdd6441986da02f9dd4394f03a",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "naturalist",
+        "name": "Naturalist",
+        "version": "2.0.7",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/crispytwig/Naturalist/issues",
+    "license_files": []
+  },
+  {
+    "filename": "obbcrashfix-1.0.0.jar",
+    "size": 2617,
+    "sha256": "ccb00eb42dedb332bec06642cd6677fdb10fd90adc9a122aec7ca2996f0d2310",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "obbcrashfix",
+        "name": "Create OBB Collision Crash Fix",
+        "version": "1.0.0",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "pandalib-neoforge-1.21.1-0.6.2.jar",
+    "size": 7904509,
+    "sha256": "324405fcd69282423b6904401854ca8097b4b5e15dbee64757980fc802ea93e3",
+    "license": "GNU LGPLv3",
+    "mods": [
+      {
+        "id": "pandalib",
+        "name": "PandaLib",
+        "version": "0.6.2",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/ThePandaOliver/PandaLib/issues",
+    "license_files": [
+      "LICENSE.md"
+    ]
+  },
+  {
+    "filename": "projectvibrantjourneys-1.21.1-7.0.9.jar",
+    "size": 762997,
+    "sha256": "fcc49a99409848caa67c5a8d7385ea3d0104c8d6d4616896d4fedab6730070c9",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "projectvibrantjourneys",
+        "name": "Project: Vibrant Journeys",
+        "version": "1.21.1-7.0.9",
+        "url": "https://www.orderedchaos.dev/"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "railways-0.3.0-beta.2+neoforge-mc1.21.1.jar",
+    "size": 18728584,
+    "sha256": "64b74ddad661deae1cfe7e8334cfa3d39bb8ef7b761f83595ba0476c4a9bb1d5",
+    "license": "LGPL-3.0 license",
+    "mods": [
+      {
+        "id": "railways",
+        "name": "Create: Steam 'n' Rails 1.21.1",
+        "version": "0.3.0-beta.2+neoforge-mc1.21.1",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/Porters-of-Railways/Railway-1.21.1/issues",
+    "license_files": []
+  },
+  {
+    "filename": "rechiseled-1.2.6-neoforge-mc1.21.jar",
+    "size": 11526036,
+    "sha256": "cd638bb122d7e1afce4f38b1c7da3af99be7b9f523869cfbc15e5347db5f8d9a",
+    "license": "All rights reserved",
+    "mods": [
+      {
+        "id": "rechiseled",
+        "name": "Rechiseled",
+        "version": "1.2.6",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/rechiseled"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/SuperMartijn642/Rechiseled/issues",
+    "license_files": []
+  },
+  {
+    "filename": "refurbished_furniture-neoforge-1.21.1-1.0.22-signed.jar",
+    "size": 7133477,
+    "sha256": "953a7840261eb79959769a97caa60cba2ee141700a4cbe208825268327136bdf",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "refurbished_furniture",
+        "name": "MrCrayfish's Furniture Mod: Refurbished",
+        "version": "1.0.22",
+        "url": "https://mrcrayfish.com/mods/furniture_refurbished"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": [
+      "LICENSE_refurbished_furniture"
+    ]
+  },
+  {
+    "filename": "regions_unexplored-neoforge-1.21.1-0.5.6.1.jar",
+    "size": 5496016,
+    "sha256": "f2e5dafdad0865a1628b9e7d5ff67e4b426007c4c15942be9ae0c46635829e42",
+    "license": "ARR",
+    "mods": [
+      {
+        "id": "regions_unexplored",
+        "name": "Regions Unexplored",
+        "version": "0.5.6.1",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+    "size": 341009,
+    "sha256": "25b4f3502d25c535004acd4a9420272fff01d2f1e2df352239fec93fdab005d4",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "resourcefulconfig",
+        "name": "Resourcefulconfig",
+        "version": "3.0.11",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/Team-Resourceful/Resourceful-Config/issues",
+    "license_files": []
+  },
+  {
+    "filename": "resourcefullib-neoforge-1.21-3.0.12.jar",
+    "size": 484332,
+    "sha256": "5e36f2c69de008dc5795f730c84ab767688f15c810944b585485349a0c911261",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "resourcefullib",
+        "name": "Resourceful Lib",
+        "version": "3.0.12",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/Team-Resourceful/ResourcefulLib/issues/new/choose",
+    "license_files": []
+  },
+  {
+    "filename": "rhino-2101.2.7-build.85.jar",
+    "size": 882075,
+    "sha256": "e0e9b0e78edd380440266c0f4ea8d489dac851ef075a4566a66a6dae2f7bbb66",
+    "license": "MPL-2.0",
+    "mods": [
+      {
+        "id": "rhino",
+        "name": "Rhino",
+        "version": "2101.2.7-build.85",
+        "url": "https://kubejs.com"
+      }
+    ],
+    "issueTrackerURL": "https://kubejs.com/support?source=rhino&mc=2101&loader=neoforge",
+    "license_files": []
+  },
+  {
+    "filename": "ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar",
+    "size": 76369,
+    "sha256": "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24",
+    "license": "MIT License",
+    "mods": [
+      {
+        "id": "ritchiesprojectilelib",
+        "name": "Ritchie's Projectile Library",
+        "version": "2.1.2",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/Wagers-of-Industrial-Warfare/RitchiesProjectileLib/issues",
+    "license_files": []
+  },
+  {
+    "filename": "sable-neoforge-1.21.1-2.0.6.jar",
+    "size": 12986135,
+    "sha256": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2",
+    "license": "PolyForm Shield License 1.0.0",
+    "mods": [
+      {
+        "id": "sable",
+        "name": "Sable",
+        "version": "2.0.6",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/ryanhcode/sable/issues",
+    "license_files": [
+      "LICENSE.md"
+    ]
+  },
+  {
+    "filename": "simpleplanes-1.21.1-5.3.9.jar",
+    "size": 904148,
+    "sha256": "7ca65668773f3d3f0a2954691f1ed859cb346c3e1ecad7cd85c6c9244500a8b1",
+    "license": "LGPLv3",
+    "mods": [
+      {
+        "id": "simpleplanes",
+        "name": "Simple Planes",
+        "version": "5.3.9",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "sliceanddice-4.3.4-neoforge.jar",
+    "size": 1356389,
+    "sha256": "b3982e89611761d7f1cdce90794cd88498a2c9e1447d8a1aba33ed831f3c9201",
+    "license": "https://github.com/pssbletrngle/sliceanddice/blob/main/1.21.x/LICENSE.md",
+    "mods": [
+      {
+        "id": "sliceanddice",
+        "name": "Create Slice & Dice",
+        "version": "4.3.4",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/pssbletrngle/sliceanddice/issues",
+    "license_files": [
+      "LICENSE_Create Slice & Dice.md"
+    ]
+  },
+  {
+    "filename": "snowundertrees-1.21.1-1.5.1.jar",
+    "size": 30512,
+    "sha256": "b146501cafd389d3fe1e8b3945b22bef5dcef7ff8345a2aa027c170c3cfbaf1d",
+    "license": "MIT https://github.com/bl4ckscor3/SnowUnderTrees/blob/1.21/LICENSE",
+    "mods": [
+      {
+        "id": "snowundertrees",
+        "name": "Snow Under Trees",
+        "version": "${file.jarVersion}",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/snow-under-trees"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+    "size": 1292934,
+    "sha256": "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d",
+    "license": "Polyform-Shield-1.0.0",
+    "mods": [
+      {
+        "id": "sodium",
+        "name": "Sodium",
+        "version": "0.8.13+mc1.21.1",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": [
+      "LICENSE.md"
+    ]
+  },
+  {
+    "filename": "sophisticatedbackpacks-1.21.1-3.26.18.2235.jar",
+    "size": 1258042,
+    "sha256": "5ab9275e2bb250a8c69610d55d7a56082da42c51e887ccaadf9b913276a32a84",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "sophisticatedbackpacks",
+        "name": "Sophisticated Backpacks",
+        "version": "3.26.18",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/P3pp3rF1y/SophisticatedBackpacks/issues",
+    "license_files": []
+  },
+  {
+    "filename": "sophisticatedcore-1.21.1-1.5.21.2439.jar",
+    "size": 1825693,
+    "sha256": "6bf1e502d6e8928fbf5beda4b0a2e1d6e4edf5265cf45a966494395ee577c7ab",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "sophisticatedcore",
+        "name": "Sophisticated Core",
+        "version": "1.5.21",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-core"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/P3pp3rF1y/SophisticatedCore/issues",
+    "license_files": []
+  },
+  {
+    "filename": "sound-physics-remastered-neoforge-1.21.1-1.5.2.jar",
+    "size": 204230,
+    "sha256": "108cac1fe49d0dc210183d69787db5a359cdc03c5b580eb8ab0208be7f072982",
+    "license": "GPL",
+    "mods": [
+      {
+        "id": "sound_physics_remastered",
+        "name": "Sound Physics Remastered",
+        "version": "1.21.1-1.5.2",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/henkelmax/sound-physics-remastered/issues",
+    "license_files": []
+  },
+  {
+    "filename": "spark-1.10.124-neoforge.jar",
+    "size": 3642581,
+    "sha256": "647e8a81afbe414dba1df4ba15fd06c5d32d4cb544e68828405e8e074c2e16db",
+    "license": "GPLv3",
+    "mods": [
+      {
+        "id": "spark",
+        "name": "spark",
+        "version": "1.10.124",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "spartan_weaponry_unofficial-1.2.3-1.21.1.jar",
+    "size": 2873389,
+    "sha256": "84d3ddafb519e2f5e03f2681ff52c30c92c9512181f61a7a7487399a0179888f",
+    "license": "Apache License v2.0",
+    "mods": [
+      {
+        "id": "spartan_weaponry_unofficial",
+        "name": "Spartan Weaponry Unofficial",
+        "version": "1.2.3",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/spartan-weaponry"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/ObliviousSpartan/SpartanWeaponry/issues",
+    "license_files": []
+  },
+  {
+    "filename": "stagelock-neoforge-1.21.1-0.1.2.jar",
+    "size": 315728,
+    "sha256": "8419ed9580cb0c624be346bbe5b3970bb9fa75bdfc28ecde26feacfec22dae3a",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "stagelock",
+        "name": "StageLock",
+        "version": "0.1.2",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "structurize-1.0.832-1.21.1.jar",
+    "size": 1063849,
+    "sha256": "b6ede7635c63a80bd3d034c1ad3e74c648b8478f341f883d7d29c3dcf90b79ce",
+    "license": "GPL 3.0",
+    "mods": [
+      {
+        "id": "structurize",
+        "name": "Structurize",
+        "version": "1.0.832-1.21.1",
+        "url": "https://minecolonies.com/"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/ldtteam/structurize/issues/new/choose",
+    "license_files": []
+  },
+  {
+    "filename": "struts-1.3.1.jar",
+    "size": 216678,
+    "sha256": "21002a8b6881a3d08da74f03f29ab23551db50d755d7e75b8b94847511d9a863",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "struts",
+        "name": "Strut Your Stuff",
+        "version": "1.3.1",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+    "size": 207514,
+    "sha256": "d2ba7b839a2268e4e223457e813d11aa2476c3bf708a7bba691d8fc851778a4b",
+    "license": "All rights reserved",
+    "mods": [
+      {
+        "id": "supermartijn642configlib",
+        "name": "SuperMartijn642's Config Library",
+        "version": "1.1.8",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-config-lib"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/SuperMartijn642/SuperMartijn642sConfigLib/issues",
+    "license_files": []
+  },
+  {
+    "filename": "supermartijn642corelib-1.1.24-neoforge-mc1.21.jar",
+    "size": 560783,
+    "sha256": "22884e7c6b7c4847e7bb97fbfa61b5f836b7909bb468e7637f6788be56e59f00",
+    "license": "All rights reserved",
+    "mods": [
+      {
+        "id": "supermartijn642corelib",
+        "name": "SuperMartijn642's Core Lib",
+        "version": "1.1.24",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-core-lib"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/SuperMartijn642/SuperMartijn642sCoreLib/issues",
+    "license_files": []
+  },
+  {
+    "filename": "supplementaries-1.21.1-4.0.2-neoforge.jar",
+    "size": 13840377,
+    "sha256": "2c2e0c98e0cc21874d8b2130bc773a2a5a6cadd854b9c8163d0e1f32e2ddffb0",
+    "license": "Supplementaries Team License v.1.5",
+    "mods": [
+      {
+        "id": "supplementaries",
+        "name": "Supplementaries",
+        "version": "1.21.1-4.0.2",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/MehVahdJukaar/supplementaries/issues",
+    "license_files": [
+      "LICENSE_Supplementaries.md"
+    ]
+  },
+  {
+    "filename": "swashbucklers! 2.6.6C 1.21.1 neoforge.jar",
+    "size": 1557167,
+    "sha256": "61e38ac756394746896ddc23d00ac01b1071224397f5a059974f591968d25cff",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "hpm",
+        "name": "HalsPirateMod",
+        "version": "2.6.6",
+        "url": "https://halbear.net/"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "t_and_t-fabric-neoforge-1.13.11.jar",
+    "size": 3553006,
+    "sha256": "270fc0d1c99e54bc15f43d64bdaac60a90cb896efc357af624988e677136440f",
+    "license": "CC-BY-NC-ND-4.0",
+    "mods": [
+      {
+        "id": "t_and_t",
+        "name": "Towns and Towers",
+        "version": "1.13.11",
+        "url": "https://modrinth.com/mod/towns-and-towers"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": [
+      "LICENSE_Towns_and_Towers"
+    ]
+  },
+  {
+    "filename": "tectonic-3.0.28-neoforge-21.1.jar",
+    "size": 451757,
+    "sha256": "cf188c70e7dd94f6e3a81cef9fe99f1151f13217809f7576aaedb0c3e6547ae1",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "tectonic",
+        "name": "Tectonic",
+        "version": "3.0.28",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "tfmg-1.21.1-1.2.3a-community.jar",
+    "size": 5052013,
+    "sha256": "1c62d14061c8252797543b8f7a1ca4deda87ae41f3bbade599ed161dfd2de48a",
+    "license": "MIT",
+    "mods": [
+      {
+        "id": "tfmg",
+        "name": "Create: The Factory Must Grow",
+        "version": "1.2.3a-community",
+        "url": "https://github.com/Metallurgists-of-Create/Create-TFMG-CE"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/Metallurgists-of-Create/Create-TFMG-CE/issues/",
+    "license_files": []
+  },
+  {
+    "filename": "travelersbackpack-neoforge-1.21.1-10.1.39.jar",
+    "size": 1425397,
+    "sha256": "3beae748c4e5788a2353ab14ade92ff68a097fc444bc95beaf526123a5b0536b",
+    "license": "GNU LESSER GENERAL PUBLIC LICENSE",
+    "mods": [
+      {
+        "id": "travelersbackpack",
+        "name": "Traveler's Backpack",
+        "version": "10.1.39",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/travelers-backpack"
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  },
+  {
+    "filename": "unified-xaero-worldmap-2.0.4+1.21.1-neoforge.jar",
+    "size": 534595,
+    "sha256": "de03c3b23e5920575d573efe8d5e78fe52adacf6d38a4cd2af6a18c6055059b9",
+    "license": "CC0-1.0",
+    "mods": [
+      {
+        "id": "unified_xaero_worldmap",
+        "name": "Unified Xaero Worldmap",
+        "version": "2.0.4",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": [
+      "LICENSE_unified-xaero-worldmap"
+    ]
+  },
+  {
+    "filename": "variantsandventures-neoforge-1.0.29+mc1.21.1.jar",
+    "size": 1101475,
+    "sha256": "c9cb10777088ec1382a0e98a303a4a741bd47931720f27d0512f14bb9eb74b38",
+    "license": "CC-BY-NC-ND-4.0",
+    "mods": [
+      {
+        "id": "variantsandventures",
+        "name": "Variants&Ventures",
+        "version": "1.0.29",
+        "url": "https://github.com/Faboslav/variants-and-ventures"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/Faboslav/variants-and-ventures/issues",
+    "license_files": []
+  },
+  {
+    "filename": "vista-1.21.1-5.5.6-neoforge.jar",
+    "size": 5777915,
+    "sha256": "805c7516740a5df50a165170b6c5b3a03d2fce868d8a645e6afb382ff99d7cf7",
+    "license": "Supplementaries Team License v.1.5",
+    "mods": [
+      {
+        "id": "vista",
+        "name": "Vista",
+        "version": "1.21.1-5.5.6",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://github.com/MehVahdJukaar/cameramod/issues",
+    "license_files": [
+      "LICENSE_Vista.md"
+    ]
+  },
+  {
+    "filename": "waystones-neoforge-1.21.1-21.1.46.jar",
+    "size": 1223229,
+    "sha256": "ca76a4457160e8353b1f013a21ab377b264141f466d84ec8952a123058b8af78",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "waystones",
+        "name": "Waystones",
+        "version": "21.1.46",
+        "url": "https://mods.twelveiterations.com/minecraft/waystones"
+      }
+    ],
+    "issueTrackerURL": "https://github.com/TwelveIterations/Waystones/issues",
+    "license_files": [
+      "LICENSE_Waystones"
+    ]
+  },
+  {
+    "filename": "worldedit-mod-7.3.8.jar",
+    "size": 6222854,
+    "sha256": "5e7752c97876d87411e3760bcc573cc431f43c453722e6959fa7fe54db1b01ca",
+    "license": "GPLv3",
+    "mods": [
+      {
+        "id": "worldedit",
+        "name": "WorldEdit",
+        "version": "7.3.8+6939-7d32b45",
+        "url": "https://enginehub.org/worldedit/"
+      }
+    ],
+    "issueTrackerURL": "https://discord.gg/enginehub",
+    "license_files": []
+  },
+  {
+    "filename": "xaerominimap-neoforge-1.21.1-26.6.0.jar",
+    "size": 2186351,
+    "sha256": "d3398221b2262abfe2d394b588122e5b3fd2e4d8c4bf66a5fd357352fcf51b2e",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "xaerominimap",
+        "name": "Xaero's Minimap",
+        "version": "26.6.0",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap/issues",
+    "license_files": [
+      "LICENSE_xaerohud"
+    ]
+  },
+  {
+    "filename": "xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+    "size": 1427078,
+    "sha256": "6a42b6f01bd96b496e5fcc07d4541bad1a699d9ec8ad58ad40d5dcfe23a7d4c7",
+    "license": "All Rights Reserved",
+    "mods": [
+      {
+        "id": "xaeroworldmap",
+        "name": "Xaero's World Map",
+        "version": "1.47.0",
+        "url": ""
+      }
+    ],
+    "issueTrackerURL": "",
+    "license_files": []
+  }
+]

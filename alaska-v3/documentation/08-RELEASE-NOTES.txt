@@ -1,0 +1,7 @@
+Create Kingdoms: Alaska v3.0.0 — Industrial Modernization
+Minecraft Java Edition 1.21.1 | NeoForge 21.1.265 | 64-bit Java 21
+Allocate 8 GB to Minecraft; 16 GB total system RAM recommended. On a computer with 32 GB RAM, 12 GB may help if necessary. Shaders start disabled.
+Use only the exact v3.0.0 pack. The full local archive has 161 JARs. Obtain third-party files from authorized sources; the complete bundled ZIP is not approved for public redistribution yet.
+
+RELEASE NOTES
+Added Mekanism and Mekanism Generators, KubeJS/Rhino, StageLock and FTB quest framework. Expanded AE2 with AdvancedAE, ExtendedAE and JEI integration. Added Storage Drawers, Create add-ons and building/decorative mods. Global four-stage research unlocks industrial modernization, nuclear modernization, advanced automation and quantum engineering. Existing world and inventories preserved. No ore retrogen; SQ Nuclear excluded. Production acceptance 13/13 and fresh client acceptance 12/12, as reported by the administrator. Static research audit and individual machinery tests completed; a full fresh survival progression playthrough and sustained benchmark were not performed. Known issues: existing TFMG recipe parsing and compatibility loot-table warnings; server contains an older Farmer's Delight JAR in addition to the current one; no changes made to that working setup. Optional third-party shaders and resource packs are not bundled in this release package. Public redistribution authorization is pending.

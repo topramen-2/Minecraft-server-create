@@ -1,0 +1,7 @@
+Create Kingdoms: Alaska v3.0.0 — Industrial Modernization
+Minecraft Java Edition 1.21.1 | NeoForge 21.1.265 | 64-bit Java 21
+Allocate 8 GB to Minecraft; 16 GB total system RAM recommended. On a computer with 32 GB RAM, 12 GB may help if necessary. Shaders start disabled.
+Use only the exact v3.0.0 pack. The full local archive has 161 JARs. Obtain third-party files from authorized sources; the complete bundled ZIP is not approved for public redistribution yet.
+
+UPGRADING FROM v2.1.0
+Close Minecraft. Keep your old game folder unchanged as a backup. Follow the fresh installation guide in a new folder. The locally compared old pack had 122 JARs; the new pack has 161 (44 added, 5 removed, 117 unchanged by hash). The older public release advertised 120, so an incremental patch is not recommended. Do not copy your old mods or entire config folder. After joining successfully, you may copy your own schematics, screenshots and saved worlds (back up worlds before opening them), and Xaero map/waypoint data if compatible. Reconfigure controls and graphics manually, or carefully merge personal settings while retaining the Academy resource pack. Multiplayer inventories and buildings are stored on the server and do not need copying.
