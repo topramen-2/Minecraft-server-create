@@ -76,13 +76,14 @@ with tempfile.TemporaryDirectory(dir=args.out.parent) as tmp:
         with path.open("rb") as stream:
             return hashlib.file_digest(stream,"sha256").hexdigest()
     meta={"minecraft":"1.21.1","atm10":"8.6","neoforge":"21.1.266","javaMajor":21,"jars":len(jars),"assets":[{"name":x.name,"sha256":digest(x)} for x in assets]}
-    # Resolve the actual Windows runtime once per release so every client gets the same patch.
-    api="https://api.adoptium.net/v3/assets/latest/21/hotspot?architecture=x64&image_type=jre&os=windows&vendor=eclipse"
-    with urllib.request.urlopen(api, timeout=60) as response:
-        runtime=json.load(response)[0]
-    package=runtime["binary"]["package"]
-    meta.update(repo=args.repo, tag=args.tag, javaVersion=runtime["version"]["semver"],
-                javaUrl=package["link"], javaSha256=package["checksum"])
+    # Pin the Windows runtime and its SHA-256 from the official Temurin release assets.
+    meta.update(
+        repo=args.repo,
+        tag=args.tag,
+        javaVersion="21.0.13.1+2",
+        javaUrl="https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_x64_windows_hotspot_21.0.13.1_2.zip",
+        javaSha256="e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
+    )
     neo="https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.266/neoforge-21.1.266-installer.jar"
     with urllib.request.urlopen(neo+".sha1", timeout=60) as response:
         sha1=response.read().decode().strip().split()[0]
